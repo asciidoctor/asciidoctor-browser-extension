@@ -29,8 +29,8 @@ endif::[]
 :url-edge-webstore: https://microsoftedge.microsoft.com/addons/detail/asciidoctorjs-live-previ/pefkelkanablhjdekgdahplkccnbdggd
 // Graphics
 :url-chrome-webstore-image: https://raw.githubusercontent.com/asciidoctor/asciidoctor-browser-extension/main/promotional/chromewebstore-badge-wborder-496x150.png
-:url-mozilla-addon-image: https://blog.mozilla.org/addons/files/2020/04/get-the-addon-fx-apr-2020.svg
-:url-opera-addon-image: https://web.archive.org/web/20230121030317if_/https://dev.opera.com/extensions/branding-guidelines/addons_206x58_en@2x.png
+:url-mozilla-addon-image: https://raw.githubusercontent.com/asciidoctor/asciidoctor-browser-extension/main/promotional/firefox-addons-badge.svg
+:url-opera-addon-image: https://raw.githubusercontent.com/asciidoctor/asciidoctor-browser-extension/main/promotional/opera-addons-badge-412x116.png
 :url-edge-webstore-image: https://raw.githubusercontent.com/asciidoctor/asciidoctor-browser-extension/main/promotional/edgewebstore-badge.png
 
 Enjoy AsciiDoc everywhere your browser goes with the {project-name}.
